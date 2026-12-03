@@ -1,0 +1,27 @@
+Metrics/CyclomaticComplexity:
+  Description: Disallows methods with a cyclomatic complexity higher than `MaxComplexity`
+  MaxComplexity: 10
+  Excluded:
+    - src/kino-opus/packet.cr
+    - src/kino-opus/range_coder.cr
+    - src/kino-opus/celt_pvq.cr
+    - src/kino-opus/celt_decoder.cr
+    - src/kino-opus/celt_encoder.cr
+    - src/kino-opus/silk_decoder.cr
+    - src/kino-opus/decoder.cr
+  Enabled: true
+  Severity: Warning
+
+Naming/BlockParameterName:
+  Description: Disallows non-descriptive block parameter names
+  MinNameLength: 3
+  AllowNamesEndingInNumbers: true
+  Excluded:
+    - src/kino-opus/celt_mdct.cr
+    - src/kino-opus/celt_pvq.cr
+    - src/kino-opus/celt_decoder.cr
+    - src/kino-opus/celt_encoder.cr
+    - src/kino-opus/silk_decoder.cr
+    - src/kino-opus/decoder.cr
+  Enabled: true
+  Severity: Convention
